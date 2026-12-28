@@ -1,0 +1,2350 @@
+{
+  "app": "hiyori-japanese",
+  "exportedAt": "2026-12-23",
+  "total": 180,
+  "questions": [
+    {
+      "qid": "01-q01",
+      "lesson": "01",
+      "type": "choice",
+      "question": "「我是學生」：私（　）学生です。",
+      "answer": "は",
+      "options": [
+        "は",
+        "の",
+        "か"
+      ],
+      "explanation": "主題用 は，讀作 wa。",
+      "concept": "です句"
+    },
+    {
+      "qid": "01-q02",
+      "lesson": "01",
+      "type": "choice",
+      "question": "「我不是學生」的正式否定：私は学生（　）。",
+      "answer": "ではありません",
+      "options": [
+        "ではありません",
+        "ですか",
+        "で"
+      ],
+      "explanation": "ではありません 表示名詞否定。",
+      "concept": "否定"
+    },
+    {
+      "qid": "01-q03",
+      "lesson": "01",
+      "type": "fill",
+      "question": "把「学生です」改成問句，句尾加哪個假名？",
+      "answer": "か",
+      "variants": [
+        "か。"
+      ],
+      "explanation": "ですか 用於禮貌提問。",
+      "concept": "ですか"
+    },
+    {
+      "qid": "01-q04",
+      "lesson": "01",
+      "type": "reorder",
+      "question": "組成「這位是田中先生」。",
+      "answer": "こちらは 田中さん です",
+      "tokens": [
+        "こちらは",
+        "田中さん",
+        "です"
+      ],
+      "explanation": "こちらは 用來介紹他人。",
+      "concept": "こちらは"
+    },
+    {
+      "qid": "01-q05",
+      "lesson": "01",
+      "type": "fill",
+      "question": "「我的朋友」：私（　）友達。",
+      "answer": "の",
+      "variants": [],
+      "explanation": "所有或關係用 の。",
+      "concept": "の"
+    },
+    {
+      "qid": "01-q06",
+      "lesson": "01",
+      "type": "choice",
+      "question": "「林是學生，田中是公司職員」：林さんは学生（　）、田中さんは会社員です。",
+      "answer": "で",
+      "options": [
+        "で",
+        "の",
+        "か"
+      ],
+      "explanation": "用 で 連接兩個名詞述語。",
+      "concept": "で連接"
+    },
+    {
+      "qid": "01-q07",
+      "lesson": "01",
+      "type": "reorder",
+      "question": "組成「我是台灣人，也是學生」，先說國籍。",
+      "answer": "私は 台湾人 で 学生 です",
+      "tokens": [
+        "私は",
+        "台湾人",
+        "で",
+        "学生",
+        "です"
+      ],
+      "explanation": "同一主題不必重複 私は。",
+      "concept": "で連接"
+    },
+    {
+      "qid": "01-q08",
+      "lesson": "01",
+      "type": "fill",
+      "question": "電話番号は（　）ですか。用平假名填「幾號」。",
+      "answer": "なんばん",
+      "variants": [
+        "何番"
+      ],
+      "explanation": "何番 念作 なんばん。",
+      "concept": "電話"
+    },
+    {
+      "qid": "01-q09",
+      "lesson": "01",
+      "type": "choice",
+      "question": "聽到「どうぞよろしくお願いします」，怎麼回應？",
+      "answer": "こちらこそ。",
+      "options": [
+        "こちらこそ。",
+        "お名前は？",
+        "何番ですか。"
+      ],
+      "explanation": "こちらこそ 回應對方的客套話。",
+      "concept": "こちらこそ"
+    },
+    {
+      "qid": "01-q10",
+      "lesson": "01",
+      "type": "choice",
+      "question": "「学生ではありません」口語化怎麼說？",
+      "answer": "学生じゃありません。",
+      "options": [
+        "学生じゃありません。",
+        "学生です。",
+        "学生ですか。"
+      ],
+      "explanation": "では 可以縮成 じゃ。",
+      "concept": "否定"
+    },
+    {
+      "qid": "02-q01",
+      "lesson": "02",
+      "type": "choice",
+      "question": "離說話者近的物品用哪個？",
+      "answer": "これ",
+      "options": [
+        "これ",
+        "それ",
+        "あれ"
+      ],
+      "explanation": "これ 指說話者身邊的東西。",
+      "concept": "こそあど"
+    },
+    {
+      "qid": "02-q02",
+      "lesson": "02",
+      "type": "fill",
+      "question": "（　）本は私のです。（這本書是我的）",
+      "answer": "この",
+      "variants": [],
+      "explanation": "この 後面緊跟名詞 本。",
+      "concept": "この・その・あの"
+    },
+    {
+      "qid": "02-q03",
+      "lesson": "02",
+      "type": "choice",
+      "question": "「你的傘是哪一把？」あなたの傘は（　）ですか。",
+      "answer": "どれ",
+      "options": [
+        "どれ",
+        "だれ",
+        "どの"
+      ],
+      "explanation": "問物品用どれ；どの後面要接名詞。",
+      "concept": "どれ・だれ"
+    },
+    {
+      "qid": "02-q04",
+      "lesson": "02",
+      "type": "reorder",
+      "question": "組成「這是誰的雜誌？」",
+      "answer": "これは 誰の 雑誌ですか",
+      "tokens": [
+        "これは",
+        "誰の",
+        "雑誌ですか"
+      ],
+      "explanation": "誰の＋名詞 問所有者。",
+      "concept": "誰の"
+    },
+    {
+      "qid": "02-q05",
+      "lesson": "02",
+      "type": "choice",
+      "question": "「田中也是學生」：田中さん（　）学生です。",
+      "answer": "も",
+      "options": [
+        "も",
+        "は",
+        "と"
+      ],
+      "explanation": "も 表示「也」，取代は。",
+      "concept": "も"
+    },
+    {
+      "qid": "02-q06",
+      "lesson": "02",
+      "type": "fill",
+      "question": "「林和田中是朋友」：林さん（　）田中さんは友達です。",
+      "answer": "と",
+      "variants": [],
+      "explanation": "と 連接兩個名詞。",
+      "concept": "と"
+    },
+    {
+      "qid": "02-q07",
+      "lesson": "02",
+      "type": "reorder",
+      "question": "組成「那不是我的鉛筆」。",
+      "answer": "それは 私の 鉛筆では ありません",
+      "tokens": [
+        "それは",
+        "私の",
+        "鉛筆では",
+        "ありません"
+      ],
+      "explanation": "否定用ではありません。",
+      "concept": "否定"
+    },
+    {
+      "qid": "02-q08",
+      "lesson": "02",
+      "type": "choice",
+      "question": "哪一句正確？",
+      "answer": "あの人は先生です。",
+      "options": [
+        "あの人は先生です。",
+        "あの先生は人です。",
+        "あれ人は先生です。"
+      ],
+      "explanation": "あの 後接名詞 人。",
+      "concept": "この・その・あの"
+    },
+    {
+      "qid": "02-q09",
+      "lesson": "02",
+      "type": "fill",
+      "question": "二選一：「這是錢還是卡片？」これはお金ですか、（　）ですか。",
+      "answer": "カード",
+      "variants": [],
+      "explanation": "第二個選項後也加ですか。",
+      "concept": "二選一"
+    },
+    {
+      "qid": "02-q10",
+      "lesson": "02",
+      "type": "choice",
+      "question": "「那個人是誰？」あの人は（　）ですか。",
+      "answer": "だれ",
+      "options": [
+        "だれ",
+        "どれ",
+        "何番"
+      ],
+      "explanation": "問人用だれ。",
+      "concept": "どれ・だれ"
+    },
+    {
+      "qid": "03-q01",
+      "lesson": "03",
+      "type": "fill",
+      "question": "「現在幾點？」今（　）ですか。用平假名填。",
+      "answer": "なんじ",
+      "variants": [
+        "何時"
+      ],
+      "explanation": "何時 念なんじ。",
+      "concept": "時刻"
+    },
+    {
+      "qid": "03-q02",
+      "lesson": "03",
+      "type": "choice",
+      "question": "「九點半」怎麼說？",
+      "answer": "九時半",
+      "options": [
+        "九時半",
+        "九時分",
+        "九半時"
+      ],
+      "explanation": "半 放在時之後。",
+      "concept": "時刻"
+    },
+    {
+      "qid": "03-q03",
+      "lesson": "03",
+      "type": "reorder",
+      "question": "組成「百貨公司上午十點到下午八點」。",
+      "answer": "デパートは 午前十時から 午後八時までです",
+      "tokens": [
+        "デパートは",
+        "午前十時から",
+        "午後八時までです"
+      ],
+      "explanation": "から 起點、まで 終點。",
+      "concept": "から・まで"
+    },
+    {
+      "qid": "03-q04",
+      "lesson": "03",
+      "type": "choice",
+      "question": "「兩點差三分」是？",
+      "answer": "二時三分前",
+      "options": [
+        "二時三分前",
+        "二時三分過ぎ",
+        "二時前三分"
+      ],
+      "explanation": "分前 表示差幾分到整點。",
+      "concept": "分前"
+    },
+    {
+      "qid": "03-q05",
+      "lesson": "03",
+      "type": "fill",
+      "question": "三分的讀音（平假名）：",
+      "answer": "さんぶん",
+      "variants": [],
+      "explanation": "三分念さんぶん，有音變。",
+      "concept": "時刻"
+    },
+    {
+      "qid": "03-q06",
+      "lesson": "03",
+      "type": "choice",
+      "question": "禮貌問「櫃檯在哪邊？」受付は（　）ですか。",
+      "answer": "どちら",
+      "options": [
+        "どちら",
+        "どれ",
+        "だれ"
+      ],
+      "explanation": "どちら 問方向較禮貌。",
+      "concept": "どちら"
+    },
+    {
+      "qid": "03-q07",
+      "lesson": "03",
+      "type": "reorder",
+      "question": "組成「電影從七點開始」。",
+      "answer": "映画は 七時からです",
+      "tokens": [
+        "映画は",
+        "七時からです"
+      ],
+      "explanation": "から 表示開始。",
+      "concept": "から・まで"
+    },
+    {
+      "qid": "03-q08",
+      "lesson": "03",
+      "type": "choice",
+      "question": "午前九時 是？",
+      "answer": "早上九點",
+      "options": [
+        "早上九點",
+        "晚上九點",
+        "九點半"
+      ],
+      "explanation": "午前 是上午。",
+      "concept": "午前・午後"
+    },
+    {
+      "qid": "03-q09",
+      "lesson": "03",
+      "type": "fill",
+      "question": "「到下午八點」：午後八時（　）。",
+      "answer": "まで",
+      "variants": [],
+      "explanation": "まで 表示終點。",
+      "concept": "から・まで"
+    },
+    {
+      "qid": "03-q10",
+      "lesson": "03",
+      "type": "choice",
+      "question": "哪一句正確？",
+      "answer": "今、午後三時五分です。",
+      "options": [
+        "今、午後三時五分です。",
+        "今、午後三時五分からです。",
+        "今、午後三時五分までです。"
+      ],
+      "explanation": "單純報時刻用です。",
+      "concept": "時刻"
+    },
+    {
+      "qid": "04-q01",
+      "lesson": "04",
+      "type": "fill",
+      "question": "「這個蘋果一個多少錢？」このりんごは一つ（　）ですか。",
+      "answer": "いくら",
+      "variants": [],
+      "explanation": "いくら 問價錢。",
+      "concept": "いくら"
+    },
+    {
+      "qid": "04-q02",
+      "lesson": "04",
+      "type": "choice",
+      "question": "「有五個」怎麼說？",
+      "answer": "五つあります",
+      "options": [
+        "五つあります",
+        "五人あります",
+        "五枚あります"
+      ],
+      "explanation": "通用數量用いつつ。",
+      "concept": "数量詞"
+    },
+    {
+      "qid": "04-q03",
+      "lesson": "04",
+      "type": "reorder",
+      "question": "組成「請給我三杯咖啡」。",
+      "answer": "コーヒーを 三つ ください",
+      "tokens": [
+        "コーヒーを",
+        "三つ",
+        "ください"
+      ],
+      "explanation": "點餐用を＋數量＋ください。",
+      "concept": "ください"
+    },
+    {
+      "qid": "04-q04",
+      "lesson": "04",
+      "type": "choice",
+      "question": "「兩根」白蘿蔔的讀音是？",
+      "answer": "にほん",
+      "options": [
+        "にほん",
+        "にぼん",
+        "にっぽん"
+      ],
+      "explanation": "二本念にほん。",
+      "concept": "助数詞音變"
+    },
+    {
+      "qid": "04-q05",
+      "lesson": "04",
+      "type": "fill",
+      "question": "「三根」用平假名寫讀音：",
+      "answer": "さんぼん",
+      "variants": [],
+      "explanation": "三本念さんぼん，半濁音化。",
+      "concept": "助数詞音變"
+    },
+    {
+      "qid": "04-q06",
+      "lesson": "04",
+      "type": "reorder",
+      "question": "組成「請給我一份咖哩飯和兩份牛排」。",
+      "answer": "カレーライスを 一つと ステーキを 二つ ください",
+      "tokens": [
+        "カレーライスを",
+        "一つと",
+        "ステーキを",
+        "二つ",
+        "ください"
+      ],
+      "explanation": "兩樣東西用と連接。",
+      "concept": "ください"
+    },
+    {
+      "qid": "04-q07",
+      "lesson": "04",
+      "type": "choice",
+      "question": "「白蘿蔔兩根 350 日圓」：大根は二本（　）三百五十円です。",
+      "answer": "で",
+      "options": [
+        "で",
+        "に",
+        "を"
+      ],
+      "explanation": "數量＋で＋金額表示合計。",
+      "concept": "で合計"
+    },
+    {
+      "qid": "04-q08",
+      "lesson": "04",
+      "type": "fill",
+      "question": "店員問「要點什麼？」：ご（　）は？用平假名填。",
+      "answer": "ちゅうもん",
+      "variants": [
+        "注文"
+      ],
+      "explanation": "注文 念ちゅうもん。",
+      "concept": "注文"
+    },
+    {
+      "qid": "04-q09",
+      "lesson": "04",
+      "type": "choice",
+      "question": "「一冊」書的讀音是？",
+      "answer": "いっさつ",
+      "options": [
+        "いっさつ",
+        "いちさつ",
+        "いっかい"
+      ],
+      "explanation": "一冊念いっさつ，促音化。",
+      "concept": "助数詞音變"
+    },
+    {
+      "qid": "04-q10",
+      "lesson": "04",
+      "type": "choice",
+      "question": "「蘋果有幾個？」りんごは（　）ありますか。",
+      "answer": "いくつ",
+      "options": [
+        "いくつ",
+        "いくら",
+        "いくつか"
+      ],
+      "explanation": "いくつ 問數量。",
+      "concept": "いくつ"
+    },
+    {
+      "qid": "05-q01",
+      "lesson": "05",
+      "type": "fill",
+      "question": "「考試是什麼時候？」テストは（　）ですか。",
+      "answer": "いつ",
+      "variants": [],
+      "explanation": "いつ 問時間。",
+      "concept": "いつ"
+    },
+    {
+      "qid": "05-q02",
+      "lesson": "05",
+      "type": "choice",
+      "question": "「下週二」怎麼說？",
+      "answer": "来週の火曜日",
+      "options": [
+        "来週の火曜日",
+        "先週の火曜日",
+        "今週の火曜日"
+      ],
+      "explanation": "来週 是下週。",
+      "concept": "星期"
+    },
+    {
+      "qid": "05-q03",
+      "lesson": "05",
+      "type": "reorder",
+      "question": "組成「電視在書架上」。",
+      "answer": "テレビは 本棚の上に あります",
+      "tokens": [
+        "テレビは",
+        "本棚の上に",
+        "あります"
+      ],
+      "explanation": "物品位置用にあります。",
+      "concept": "あります・います"
+    },
+    {
+      "qid": "05-q04",
+      "lesson": "05",
+      "type": "choice",
+      "question": "「李先生在圖書室」：李さんは図書室に（　）。",
+      "answer": "います",
+      "options": [
+        "います",
+        "あります",
+        "です"
+      ],
+      "explanation": "人用います。",
+      "concept": "あります・います"
+    },
+    {
+      "qid": "05-q05",
+      "lesson": "05",
+      "type": "fill",
+      "question": "「洗手間在哪裡？」お手洗いは（　）にありますか。",
+      "answer": "どこ",
+      "variants": [],
+      "explanation": "どこ 問場所。",
+      "concept": "こそあど場所"
+    },
+    {
+      "qid": "05-q06",
+      "lesson": "05",
+      "type": "choice",
+      "question": "離說話者和聽者都遠的場所是？",
+      "answer": "あそこ",
+      "options": [
+        "あそこ",
+        "ここ",
+        "そこ"
+      ],
+      "explanation": "あそこ 指遠處。",
+      "concept": "こそあど場所"
+    },
+    {
+      "qid": "05-q07",
+      "lesson": "05",
+      "type": "reorder",
+      "question": "組成「暑假從七月開始」。",
+      "answer": "夏休みは 七月からです",
+      "tokens": [
+        "夏休みは",
+        "七月からです"
+      ],
+      "explanation": "から 表示開始時間。",
+      "concept": "いつ"
+    },
+    {
+      "qid": "05-q08",
+      "lesson": "05",
+      "type": "choice",
+      "question": "「坐在媽媽附近（心理距離近）」用哪個？",
+      "answer": "そば",
+      "options": [
+        "そば",
+        "となり",
+        "よこ"
+      ],
+      "explanation": "そば 強調靠近的感覺。",
+      "concept": "位置詞"
+    },
+    {
+      "qid": "05-q09",
+      "lesson": "05",
+      "type": "fill",
+      "question": "「書架的上面」：本棚の（　）。用平假名填。",
+      "answer": "うえ",
+      "variants": [
+        "上"
+      ],
+      "explanation": "上 念うえ。",
+      "concept": "位置詞"
+    },
+    {
+      "qid": "05-q10",
+      "lesson": "05",
+      "type": "choice",
+      "question": "哪一句最自然地敘述物品位置？",
+      "answer": "テレビは本棚の上にあります。",
+      "options": [
+        "テレビは本棚の上にあります。",
+        "テレビは本棚の上にいます。",
+        "テレビは本棚の上をあります。"
+      ],
+      "explanation": "物品用あります，場所加に。",
+      "concept": "あります・います"
+    },
+    {
+      "qid": "06-q01",
+      "lesson": "06",
+      "type": "choice",
+      "question": "「昨天沒去銀行」：昨日銀行へ（　）。",
+      "answer": "行きませんでした",
+      "options": [
+        "行きませんでした",
+        "行きません",
+        "行きました"
+      ],
+      "explanation": "過去否定用ませんでした。",
+      "concept": "過去形"
+    },
+    {
+      "qid": "06-q02",
+      "lesson": "06",
+      "type": "fill",
+      "question": "「明天要去學校」：明日学校（　）行きます。",
+      "answer": "へ",
+      "variants": [],
+      "explanation": "方向用へ，念 e。",
+      "concept": "へ"
+    },
+    {
+      "qid": "06-q03",
+      "lesson": "06",
+      "type": "choice",
+      "question": "不確定對方有沒有要出門，問法是？",
+      "answer": "どこかへ行きますか",
+      "options": [
+        "どこかへ行きますか",
+        "どこへ行きますか",
+        "どこへも行きますか"
+      ],
+      "explanation": "どこかへ 問有無行動。",
+      "concept": "どこか"
+    },
+    {
+      "qid": "06-q04",
+      "lesson": "06",
+      "type": "reorder",
+      "question": "組成「哪裡都不去」。",
+      "answer": "どこへも 行きません",
+      "tokens": [
+        "どこへも",
+        "行きません"
+      ],
+      "explanation": "どこへも＋否定表示全稱否定。",
+      "concept": "どこか"
+    },
+    {
+      "qid": "06-q05",
+      "lesson": "06",
+      "type": "choice",
+      "question": "哪個時間要加に？",
+      "answer": "七時に起きます",
+      "options": [
+        "七時に起きます",
+        "明日に休みます",
+        "毎日に勉強します"
+      ],
+      "explanation": "具體時刻加に；相對時間不加。",
+      "concept": "時間に"
+    },
+    {
+      "qid": "06-q06",
+      "lesson": "06",
+      "type": "fill",
+      "question": "「和朋友去」：友達（　）行きます。",
+      "answer": "と",
+      "variants": [],
+      "explanation": "同行者用と。",
+      "concept": "と・で"
+    },
+    {
+      "qid": "06-q07",
+      "lesson": "06",
+      "type": "choice",
+      "question": "「三個人一起來日本」：三人（　）日本へ来ました。",
+      "answer": "で",
+      "options": [
+        "で",
+        "と",
+        "に"
+      ],
+      "explanation": "人數＋で 表示總人數。",
+      "concept": "と・で"
+    },
+    {
+      "qid": "06-q08",
+      "lesson": "06",
+      "type": "reorder",
+      "question": "組成「因為很近，所以走路來」。",
+      "answer": "近いですから 歩いて 来ます",
+      "tokens": [
+        "近いですから",
+        "歩いて",
+        "来ます"
+      ],
+      "explanation": "から 表示原因。",
+      "concept": "から・が"
+    },
+    {
+      "qid": "06-q09",
+      "lesson": "06",
+      "type": "choice",
+      "question": "「總是六點起床，但今早七點」連接詞用？",
+      "answer": "が",
+      "options": [
+        "が",
+        "から",
+        "と"
+      ],
+      "explanation": "が 表示轉折。",
+      "concept": "から・が"
+    },
+    {
+      "qid": "06-q10",
+      "lesson": "06",
+      "type": "fill",
+      "question": "「六點左右」：六時（　）。用平假名填。",
+      "answer": "ごろ",
+      "variants": [],
+      "explanation": "ごろ 表示大約的時刻。",
+      "concept": "ごろ"
+    },
+    {
+      "qid": "07-q01",
+      "lesson": "07",
+      "type": "fill",
+      "question": "「吃麵包」：パン（　）食べます。",
+      "answer": "を",
+      "variants": [],
+      "explanation": "動作對象用を。",
+      "concept": "を"
+    },
+    {
+      "qid": "07-q02",
+      "lesson": "07",
+      "type": "choice",
+      "question": "「在圖書館看報紙」：図書館（　）新聞を読みます。",
+      "answer": "で",
+      "options": [
+        "で",
+        "に",
+        "へ"
+      ],
+      "explanation": "動作場所用で。",
+      "concept": "で場所"
+    },
+    {
+      "qid": "07-q03",
+      "lesson": "07",
+      "type": "reorder",
+      "question": "組成「在學校書店買了書」。",
+      "answer": "学校の本屋で 本を 買いました",
+      "tokens": [
+        "学校の本屋で",
+        "本を",
+        "買いました"
+      ],
+      "explanation": "で 場所、を 對象。",
+      "concept": "で場所"
+    },
+    {
+      "qid": "07-q04",
+      "lesson": "07",
+      "type": "choice",
+      "question": "「打電話給朋友」：友達（　）電話をかけます。",
+      "answer": "に",
+      "options": [
+        "に",
+        "を",
+        "で"
+      ],
+      "explanation": "に 指向對象。",
+      "concept": "に"
+    },
+    {
+      "qid": "07-q05",
+      "lesson": "07",
+      "type": "choice",
+      "question": "哪個副詞後面接否定？",
+      "answer": "あまり",
+      "options": [
+        "あまり",
+        "いつも",
+        "よく"
+      ],
+      "explanation": "あまり・全然 接否定。",
+      "concept": "頻率副詞"
+    },
+    {
+      "qid": "07-q06",
+      "lesson": "07",
+      "type": "fill",
+      "question": "「完全不吃生魚片」：全然刺身を食べ（　）。",
+      "answer": "ません",
+      "variants": [],
+      "explanation": "全然＋否定。",
+      "concept": "頻率副詞"
+    },
+    {
+      "qid": "07-q07",
+      "lesson": "07",
+      "type": "choice",
+      "question": "「大約三小時」怎麼說？",
+      "answer": "三時間ぐらい",
+      "options": [
+        "三時間ぐらい",
+        "三時間ごろ",
+        "三時ぐらい"
+      ],
+      "explanation": "長度用ぐらい，時刻點用ごろ。",
+      "concept": "ぐらい・ごろ"
+    },
+    {
+      "qid": "07-q08",
+      "lesson": "07",
+      "type": "reorder",
+      "question": "組成「修理費大約五千日圓」。",
+      "answer": "修理代は 五千円ぐらいです",
+      "tokens": [
+        "修理代は",
+        "五千円ぐらいです"
+      ],
+      "explanation": "金額＋ぐらいです。",
+      "concept": "ぐらい・ごろ"
+    },
+    {
+      "qid": "07-q09",
+      "lesson": "07",
+      "type": "choice",
+      "question": "「搭公車」：バス（　）乗ります。",
+      "answer": "に",
+      "options": [
+        "に",
+        "を",
+        "で"
+      ],
+      "explanation": "乗ります 的目標用に；降ります 用を。",
+      "concept": "に"
+    },
+    {
+      "qid": "07-q10",
+      "lesson": "07",
+      "type": "fill",
+      "question": "「經常吃水果」：（　）果物を食べます。用平假名填。",
+      "answer": "よく",
+      "variants": [],
+      "explanation": "よく 表示經常，接肯定。",
+      "concept": "頻率副詞"
+    },
+    {
+      "qid": "08-q01",
+      "lesson": "08",
+      "type": "choice",
+      "question": "「熱鬧的地方」：賑やか（　）所。",
+      "answer": "な",
+      "options": [
+        "な",
+        "い",
+        "の"
+      ],
+      "explanation": "な形容詞加な接名詞。",
+      "concept": "な形容詞"
+    },
+    {
+      "qid": "08-q02",
+      "lesson": "08",
+      "type": "fill",
+      "question": "「辣的料理」：辛（　）料理。",
+      "answer": "い",
+      "variants": [],
+      "explanation": "い形容詞直接接名詞。",
+      "concept": "い形容詞"
+    },
+    {
+      "qid": "08-q03",
+      "lesson": "08",
+      "type": "choice",
+      "question": "哪個是な形容詞？",
+      "answer": "きれい",
+      "options": [
+        "きれい",
+        "美しい",
+        "新しい"
+      ],
+      "explanation": "きれいな景色，きれい是な形容詞。",
+      "concept": "な形容詞"
+    },
+    {
+      "qid": "08-q04",
+      "lesson": "08",
+      "type": "reorder",
+      "question": "組成「台北是什麼樣的地方？」",
+      "answer": "台北は どんな 所ですか",
+      "tokens": [
+        "台北は",
+        "どんな",
+        "所ですか"
+      ],
+      "explanation": "どんな 後接名詞。",
+      "concept": "どんな"
+    },
+    {
+      "qid": "08-q05",
+      "lesson": "08",
+      "type": "choice",
+      "question": "「不貴」：高（　）です。",
+      "answer": "くない",
+      "options": [
+        "くない",
+        "じゃありません",
+        "くないでした"
+      ],
+      "explanation": "い形容詞否定：去い＋くない。",
+      "concept": "形容詞否定"
+    },
+    {
+      "qid": "08-q06",
+      "lesson": "08",
+      "type": "fill",
+      "question": "「這裡不安靜」：ここは静か（　）ありません。",
+      "answer": "じゃ",
+      "variants": [
+        "では"
+      ],
+      "explanation": "口語否定じゃありません。",
+      "concept": "形容詞否定"
+    },
+    {
+      "qid": "08-q07",
+      "lesson": "08",
+      "type": "choice",
+      "question": "邀請「要不要一起唱歌？」一緒に歌を（　）。",
+      "answer": "歌いませんか",
+      "options": [
+        "歌いませんか",
+        "歌いましょうか",
+        "歌いますか"
+      ],
+      "explanation": "Vませんか 是邀請。",
+      "concept": "邀請"
+    },
+    {
+      "qid": "08-q08",
+      "lesson": "08",
+      "type": "reorder",
+      "question": "組成「去百貨公司買鞋子」。",
+      "answer": "デパートへ 靴を 買いに 行きます",
+      "tokens": [
+        "デパートへ",
+        "靴を",
+        "買いに",
+        "行きます"
+      ],
+      "explanation": "ます形去ます＋に行きます。",
+      "concept": "目的に行く"
+    },
+    {
+      "qid": "08-q09",
+      "lesson": "08",
+      "type": "choice",
+      "question": "「只有一頁」：一ページ（　）です。",
+      "answer": "だけ",
+      "options": [
+        "だけ",
+        "しか",
+        "ぐらい"
+      ],
+      "explanation": "だけ 表示只有，接肯定。",
+      "concept": "だけ"
+    },
+    {
+      "qid": "08-q10",
+      "lesson": "08",
+      "type": "fill",
+      "question": "「好啊，唱吧」：いいですね。歌い（　）。",
+      "answer": "ましょう",
+      "variants": [],
+      "explanation": "Vましょう 提議一起做。",
+      "concept": "邀請"
+    },
+    {
+      "qid": "09-q01",
+      "lesson": "09",
+      "type": "choice",
+      "question": "「很開心（過去）」：楽（　）です。",
+      "answer": "しかった",
+      "options": [
+        "しかった",
+        "しいでした",
+        "しくなかった"
+      ],
+      "explanation": "い形過去：去い＋かった。",
+      "concept": "い形過去"
+    },
+    {
+      "qid": "09-q02",
+      "lesson": "09",
+      "type": "fill",
+      "question": "「天氣很好（過去）」：天気が（　）です。用平假名填。",
+      "answer": "よかった",
+      "variants": [],
+      "explanation": "いい的過去是よかった。",
+      "concept": "い形過去"
+    },
+    {
+      "qid": "09-q03",
+      "lesson": "09",
+      "type": "choice",
+      "question": "「十年前很安靜」：静か（　）。",
+      "answer": "でした",
+      "options": [
+        "でした",
+        "かったです",
+        "じゃありません"
+      ],
+      "explanation": "な形過去用でした。",
+      "concept": "な形過去"
+    },
+    {
+      "qid": "09-q04",
+      "lesson": "09",
+      "type": "reorder",
+      "question": "組成「旅行不怎麼愉快」。",
+      "answer": "旅行は あまり 楽しくなかったです",
+      "tokens": [
+        "旅行は",
+        "あまり",
+        "楽しくなかったです"
+      ],
+      "explanation": "あまり＋過去否定。",
+      "concept": "過去否定"
+    },
+    {
+      "qid": "09-q05",
+      "lesson": "09",
+      "type": "choice",
+      "question": "「不怎麼有名（過去）」：あまり有名（　）。",
+      "answer": "じゃありませんでした",
+      "options": [
+        "じゃありませんでした",
+        "くなかったです",
+        "でした"
+      ],
+      "explanation": "な形過去否定。",
+      "concept": "過去否定"
+    },
+    {
+      "qid": "09-q06",
+      "lesson": "09",
+      "type": "fill",
+      "question": "「又貴又難吃」：高（　）、まずいです。",
+      "answer": "くて",
+      "variants": [],
+      "explanation": "い形て形：去い＋くて。",
+      "concept": "て形連接"
+    },
+    {
+      "qid": "09-q07",
+      "lesson": "09",
+      "type": "choice",
+      "question": "「美麗又有名」：きれい（　）、有名です。",
+      "answer": "で",
+      "options": [
+        "で",
+        "くて",
+        "な"
+      ],
+      "explanation": "な形て形用で。",
+      "concept": "て形連接"
+    },
+    {
+      "qid": "09-q08",
+      "lesson": "09",
+      "type": "reorder",
+      "question": "組成「安靜但不方便」。",
+      "answer": "静かですが 不便です",
+      "tokens": [
+        "静かですが",
+        "不便です"
+      ],
+      "explanation": "ですが 表轉折。",
+      "concept": "が轉折"
+    },
+    {
+      "qid": "09-q09",
+      "lesson": "09",
+      "type": "choice",
+      "question": "「忙碌（過去）」：忙（　）です。",
+      "answer": "しかった",
+      "options": [
+        "しかった",
+        "しいでした",
+        "しくて"
+      ],
+      "explanation": "忙しい→忙しかった。",
+      "concept": "い形過去"
+    },
+    {
+      "qid": "09-q10",
+      "lesson": "09",
+      "type": "fill",
+      "question": "「物價便宜（過去）」：物価は安（　）です。",
+      "answer": "かった",
+      "variants": [],
+      "explanation": "安い→安かった。",
+      "concept": "い形過去"
+    },
+    {
+      "qid": "10-q01",
+      "lesson": "10",
+      "type": "reorder",
+      "question": "組成「冰箱裡有起司蛋糕」。",
+      "answer": "冷蔵庫の中に チーズケーキが あります",
+      "tokens": [
+        "冷蔵庫の中に",
+        "チーズケーキが",
+        "あります"
+      ],
+      "explanation": "場所にNがあります。",
+      "concept": "存在句"
+    },
+    {
+      "qid": "10-q02",
+      "lesson": "10",
+      "type": "choice",
+      "question": "「門附近有個小女孩」：ドアの近くに女の子が（　）。",
+      "answer": "います",
+      "options": [
+        "います",
+        "あります",
+        "です"
+      ],
+      "explanation": "人用います。",
+      "concept": "あります・います"
+    },
+    {
+      "qid": "10-q03",
+      "lesson": "10",
+      "type": "fill",
+      "question": "找販賣機：「自動販賣機在那裡」自動販売機（　）あそこにあります。",
+      "answer": "は",
+      "variants": [],
+      "explanation": "已知主題用は，焦點在位置。",
+      "concept": "は・が"
+    },
+    {
+      "qid": "10-q04",
+      "lesson": "10",
+      "type": "choice",
+      "question": "問「桌子底下有沒有東西」用？",
+      "answer": "何かありますか",
+      "options": [
+        "何かありますか",
+        "何がありますか",
+        "何もありませんか"
+      ],
+      "explanation": "何か 問有無。",
+      "concept": "何か・何が"
+    },
+    {
+      "qid": "10-q05",
+      "lesson": "10",
+      "type": "choice",
+      "question": "問「教室裡有誰」用？",
+      "answer": "だれがいますか",
+      "options": [
+        "だれがいますか",
+        "だれかいますか",
+        "だれもいませんか"
+      ],
+      "explanation": "だれが 問是誰。",
+      "concept": "何か・何が"
+    },
+    {
+      "qid": "10-q06",
+      "lesson": "10",
+      "type": "fill",
+      "question": "「什麼都沒有」：何（　）ありません。",
+      "answer": "も",
+      "variants": [],
+      "explanation": "何も＋否定。",
+      "concept": "何も・だれも"
+    },
+    {
+      "qid": "10-q07",
+      "lesson": "10",
+      "type": "reorder",
+      "question": "組成「電視機上有時鐘」。",
+      "answer": "テレビの上に 時計が あります",
+      "tokens": [
+        "テレビの上に",
+        "時計が",
+        "あります"
+      ],
+      "explanation": "場所にNがあります。",
+      "concept": "存在句"
+    },
+    {
+      "qid": "10-q08",
+      "lesson": "10",
+      "type": "choice",
+      "question": "否定回答「沒有狗」：いいえ、犬（　）いません。",
+      "answer": "は",
+      "options": [
+        "は",
+        "が",
+        "を"
+      ],
+      "explanation": "否定時が改は。",
+      "concept": "否定"
+    },
+    {
+      "qid": "10-q09",
+      "lesson": "10",
+      "type": "fill",
+      "question": "「今天早上有沒有吃東西？」今朝（　）食べましたか。用平假名填。",
+      "answer": "なにか",
+      "variants": [
+        "何か"
+      ],
+      "explanation": "何か 後面的を常省略。",
+      "concept": "何か・何が"
+    },
+    {
+      "qid": "10-q10",
+      "lesson": "10",
+      "type": "choice",
+      "question": "哪一句正確？",
+      "answer": "教室に学生がいます。",
+      "options": [
+        "教室に学生がいます。",
+        "教室に学生があります。",
+        "教室を学生がいます。"
+      ],
+      "explanation": "學生是人，用います。",
+      "concept": "あります・います"
+    },
+    {
+      "qid": "11-q01",
+      "lesson": "11",
+      "type": "fill",
+      "question": "「喜歡日本料理」：日本料理（　）好きです。",
+      "answer": "が",
+      "variants": [],
+      "explanation": "喜好對象用が。",
+      "concept": "が好き"
+    },
+    {
+      "qid": "11-q02",
+      "lesson": "11",
+      "type": "choice",
+      "question": "稱讚別人鋼琴彈得好：ピアノが（　）ですね。",
+      "answer": "上手",
+      "options": [
+        "上手",
+        "得意",
+        "下手"
+      ],
+      "explanation": "上手 含褒獎，用於別人。",
+      "concept": "上手・得意"
+    },
+    {
+      "qid": "11-q03",
+      "lesson": "11",
+      "type": "choice",
+      "question": "說自己擅長游泳：水泳が（　）です。",
+      "answer": "得意",
+      "options": [
+        "得意",
+        "上手",
+        "好き"
+      ],
+      "explanation": "說自己用得意。",
+      "concept": "上手・得意"
+    },
+    {
+      "qid": "11-q04",
+      "lesson": "11",
+      "type": "reorder",
+      "question": "組成「我喜歡看電影」。",
+      "answer": "映画を 見るのが 好きです",
+      "tokens": [
+        "映画を",
+        "見るのが",
+        "好きです"
+      ],
+      "explanation": "辭書形＋のが 名詞化。",
+      "concept": "のが・こと"
+    },
+    {
+      "qid": "11-q05",
+      "lesson": "11",
+      "type": "choice",
+      "question": "「買います」的辭書形是？",
+      "answer": "買う",
+      "options": [
+        "買う",
+        "買いる",
+        "買る"
+      ],
+      "explanation": "一類動詞います段變う段。",
+      "concept": "動詞分類"
+    },
+    {
+      "qid": "11-q06",
+      "lesson": "11",
+      "type": "fill",
+      "question": "「食べます」的辭書形（平假名）：",
+      "answer": "たべる",
+      "variants": [
+        "食べる"
+      ],
+      "explanation": "二類動詞去ます加る。",
+      "concept": "動詞分類"
+    },
+    {
+      "qid": "11-q07",
+      "lesson": "11",
+      "type": "choice",
+      "question": "「来ます」的辭書形是？",
+      "answer": "来る",
+      "options": [
+        "来る",
+        "来う",
+        "来いる"
+      ],
+      "explanation": "来る 是三類動詞。",
+      "concept": "動詞分類"
+    },
+    {
+      "qid": "11-q08",
+      "lesson": "11",
+      "type": "reorder",
+      "question": "組成「妹妹鋼琴彈得很好」。",
+      "answer": "妹は ピアノが 上手です",
+      "tokens": [
+        "妹は",
+        "ピアノが",
+        "上手です"
+      ],
+      "explanation": "能力對象用が。",
+      "concept": "が上手"
+    },
+    {
+      "qid": "11-q09",
+      "lesson": "11",
+      "type": "choice",
+      "question": "「不擅長畫畫」：絵が（　）です。",
+      "answer": "下手",
+      "options": [
+        "下手",
+        "嫌い",
+        "得意"
+      ],
+      "explanation": "下手 表示不擅長。",
+      "concept": "上手・下手"
+    },
+    {
+      "qid": "11-q10",
+      "lesson": "11",
+      "type": "fill",
+      "question": "「你喜歡什麼音樂？」どんな音楽が（　）ですか。用平假名填。",
+      "answer": "すき",
+      "variants": [
+        "好き"
+      ],
+      "explanation": "好き 念すき。",
+      "concept": "が好き"
+    },
+    {
+      "qid": "12-q01",
+      "lesson": "12",
+      "type": "choice",
+      "question": "「買います」的て形是？",
+      "answer": "買って",
+      "options": [
+        "買って",
+        "買いて",
+        "買んで"
+      ],
+      "explanation": "う結尾→って。",
+      "concept": "て形"
+    },
+    {
+      "qid": "12-q02",
+      "lesson": "12",
+      "type": "choice",
+      "question": "「書きます」的て形是？",
+      "answer": "書いて",
+      "options": [
+        "書いて",
+        "書って",
+        "書んで"
+      ],
+      "explanation": "く→いて。",
+      "concept": "て形"
+    },
+    {
+      "qid": "12-q03",
+      "lesson": "12",
+      "type": "fill",
+      "question": "「飲みます」的て形（平假名）：",
+      "answer": "のんで",
+      "variants": [
+        "飲んで"
+      ],
+      "explanation": "む→んで。",
+      "concept": "て形"
+    },
+    {
+      "qid": "12-q04",
+      "lesson": "12",
+      "type": "choice",
+      "question": "「行きます」的て形是？",
+      "answer": "行って",
+      "options": [
+        "行って",
+        "行いて",
+        "行んで"
+      ],
+      "explanation": "行く是例外，行って。",
+      "concept": "て形"
+    },
+    {
+      "qid": "12-q05",
+      "lesson": "12",
+      "type": "reorder",
+      "question": "組成「請大聲朗讀」。",
+      "answer": "大きい声で 読んで ください",
+      "tokens": [
+        "大きい声で",
+        "読んで",
+        "ください"
+      ],
+      "explanation": "て形＋ください。",
+      "concept": "てください"
+    },
+    {
+      "qid": "12-q06",
+      "lesson": "12",
+      "type": "choice",
+      "question": "更婉轉的拜託是？",
+      "answer": "貸してくださいませんか",
+      "options": [
+        "貸してくださいませんか",
+        "貸してください",
+        "貸しますか"
+      ],
+      "explanation": "否定疑問更客氣。",
+      "concept": "てくださいませんか"
+    },
+    {
+      "qid": "12-q07",
+      "lesson": "12",
+      "type": "fill",
+      "question": "「壽司的做法」：おすしの作り（　）。",
+      "answer": "方",
+      "variants": [
+        "かた"
+      ],
+      "explanation": "ます形去ます＋方。",
+      "concept": "V方"
+    },
+    {
+      "qid": "12-q08",
+      "lesson": "12",
+      "type": "reorder",
+      "question": "組成「要不要我把窗戶關上？」",
+      "answer": "窓を 閉めましょうか",
+      "tokens": [
+        "窓を",
+        "閉めましょうか"
+      ],
+      "explanation": "Vましょうか 提供協助。",
+      "concept": "ましょうか"
+    },
+    {
+      "qid": "12-q09",
+      "lesson": "12",
+      "type": "choice",
+      "question": "「游泳」的て形：泳（　）。",
+      "answer": "いで",
+      "options": [
+        "いで",
+        "いて",
+        "って"
+      ],
+      "explanation": "ぐ→いで。",
+      "concept": "て形"
+    },
+    {
+      "qid": "12-q10",
+      "lesson": "12",
+      "type": "fill",
+      "question": "「請稍等」：ちょっと待（　）ください。",
+      "answer": "って",
+      "variants": [],
+      "explanation": "待つ→待って。",
+      "concept": "てください"
+    },
+    {
+      "qid": "13-q01",
+      "lesson": "13",
+      "type": "choice",
+      "question": "「書きます」的た形是？",
+      "answer": "書いた",
+      "options": [
+        "書いた",
+        "書いて",
+        "書きました"
+      ],
+      "explanation": "て形書いて→書いた。",
+      "concept": "た形"
+    },
+    {
+      "qid": "13-q02",
+      "lesson": "13",
+      "type": "fill",
+      "question": "「飲みます」的た形（平假名）：",
+      "answer": "のんだ",
+      "variants": [
+        "飲んだ"
+      ],
+      "explanation": "飲んで→飲んだ。",
+      "concept": "た形"
+    },
+    {
+      "qid": "13-q03",
+      "lesson": "13",
+      "type": "choice",
+      "question": "「看完電影後」：映画を見（　）後で。",
+      "answer": "た",
+      "options": [
+        "た",
+        "て",
+        "る"
+      ],
+      "explanation": "た後で 前用た形。",
+      "concept": "た後で"
+    },
+    {
+      "qid": "13-q04",
+      "lesson": "13",
+      "type": "reorder",
+      "question": "組成「投入硬幣，然後按按鈕」。",
+      "answer": "コインを入れて ボタンを押して ください",
+      "tokens": [
+        "コインを入れて",
+        "ボタンを押して",
+        "ください"
+      ],
+      "explanation": "て 連接順序。",
+      "concept": "て連接"
+    },
+    {
+      "qid": "13-q05",
+      "lesson": "13",
+      "type": "choice",
+      "question": "列舉動作「唸書、運動等」：勉強をし（　）、運動をしたりします。",
+      "answer": "たり",
+      "options": [
+        "たり",
+        "て",
+        "ながら"
+      ],
+      "explanation": "たり 列舉不強調順序。",
+      "concept": "たり"
+    },
+    {
+      "qid": "13-q06",
+      "lesson": "13",
+      "type": "fill",
+      "question": "「一邊喝茶」：お茶を飲み（　）、テレビを見ます。",
+      "answer": "ながら",
+      "variants": [],
+      "explanation": "ます形去ます＋ながら。",
+      "concept": "ながら"
+    },
+    {
+      "qid": "13-q07",
+      "lesson": "13",
+      "type": "reorder",
+      "question": "組成「一邊看報紙一邊吃飯」。",
+      "answer": "新聞を読みながら 食事を します",
+      "tokens": [
+        "新聞を読みながら",
+        "食事を",
+        "します"
+      ],
+      "explanation": "主要動作在後面。",
+      "concept": "ながら"
+    },
+    {
+      "qid": "13-q08",
+      "lesson": "13",
+      "type": "choice",
+      "question": "「食べます」的た形是？",
+      "answer": "食べた",
+      "options": [
+        "食べた",
+        "食べて",
+        "食べった"
+      ],
+      "explanation": "二類去ます加た。",
+      "concept": "た形"
+    },
+    {
+      "qid": "13-q09",
+      "lesson": "13",
+      "type": "choice",
+      "question": "たり句的時態由哪裡決定？",
+      "answer": "句尾的します",
+      "options": [
+        "句尾的します",
+        "第一個たり",
+        "第二個たり"
+      ],
+      "explanation": "時態看句尾。",
+      "concept": "たり"
+    },
+    {
+      "qid": "13-q10",
+      "lesson": "13",
+      "type": "fill",
+      "question": "「做了」的た形（平假名）：",
+      "answer": "した",
+      "variants": [],
+      "explanation": "する→した。",
+      "concept": "た形"
+    },
+    {
+      "qid": "14-q01",
+      "lesson": "14",
+      "type": "choice",
+      "question": "「書きます」的ない形是？",
+      "answer": "書かない",
+      "options": [
+        "書かない",
+        "書かないです",
+        "書くない"
+      ],
+      "explanation": "い段變あ段＋ない。",
+      "concept": "ない形"
+    },
+    {
+      "qid": "14-q02",
+      "lesson": "14",
+      "type": "fill",
+      "question": "「買います」的ない形（平假名）：",
+      "answer": "かわない",
+      "variants": [
+        "買わない"
+      ],
+      "explanation": "う結尾變わ＋ない。",
+      "concept": "ない形"
+    },
+    {
+      "qid": "14-q03",
+      "lesson": "14",
+      "type": "choice",
+      "question": "「来ます」的ない形是？",
+      "answer": "来ない",
+      "options": [
+        "来ない",
+        "来らない",
+        "来くない"
+      ],
+      "explanation": "来る→来ない。",
+      "concept": "ない形"
+    },
+    {
+      "qid": "14-q04",
+      "lesson": "14",
+      "type": "reorder",
+      "question": "組成「請不要使用手機」。",
+      "answer": "携帯電話を 使わないで ください",
+      "tokens": [
+        "携帯電話を",
+        "使わないで",
+        "ください"
+      ],
+      "explanation": "ない形＋でください。",
+      "concept": "ないでください"
+    },
+    {
+      "qid": "14-q05",
+      "lesson": "14",
+      "type": "choice",
+      "question": "「請不要在走廊跑」：廊下を走（　）でください。",
+      "answer": "らない",
+      "options": [
+        "らない",
+        "りない",
+        "って"
+      ],
+      "explanation": "走る→走らない。",
+      "concept": "ないでください"
+    },
+    {
+      "qid": "14-q06",
+      "lesson": "14",
+      "type": "fill",
+      "question": "「沒吃早餐就去學校」：朝ご飯を食べ（　）で、学校へ行きました。",
+      "answer": "ない",
+      "variants": [],
+      "explanation": "ないで 表伴隨。",
+      "concept": "ないで"
+    },
+    {
+      "qid": "14-q07",
+      "lesson": "14",
+      "type": "reorder",
+      "question": "組成「這個單字很好記」。",
+      "answer": "この単語は 覚えやすいです",
+      "tokens": [
+        "この単語は",
+        "覚えやすいです"
+      ],
+      "explanation": "ます形去ます＋やすい。",
+      "concept": "やすい・にくい"
+    },
+    {
+      "qid": "14-q08",
+      "lesson": "14",
+      "type": "choice",
+      "question": "「有點難寫」：ちょっと書（　）です。",
+      "answer": "きにくい",
+      "options": [
+        "きにくい",
+        "くにくい",
+        "いてにくい"
+      ],
+      "explanation": "書きにくい。",
+      "concept": "やすい・にくい"
+    },
+    {
+      "qid": "14-q09",
+      "lesson": "14",
+      "type": "choice",
+      "question": "「食べます」的ない形是？",
+      "answer": "食べない",
+      "options": [
+        "食べない",
+        "食べらない",
+        "食べくない"
+      ],
+      "explanation": "二類去ます加ない。",
+      "concept": "ない形"
+    },
+    {
+      "qid": "14-q10",
+      "lesson": "14",
+      "type": "fill",
+      "question": "「請不要忘了作業」：宿題を忘れ（　）でください。",
+      "answer": "ない",
+      "variants": [],
+      "explanation": "忘れる→忘れない。",
+      "concept": "ないでください"
+    },
+    {
+      "qid": "15-q01",
+      "lesson": "15",
+      "type": "reorder",
+      "question": "組成「現在正在看報紙」。",
+      "answer": "今 新聞を 読んでいます",
+      "tokens": [
+        "今",
+        "新聞を",
+        "読んでいます"
+      ],
+      "explanation": "て形＋います。",
+      "concept": "ています"
+    },
+    {
+      "qid": "15-q02",
+      "lesson": "15",
+      "type": "choice",
+      "question": "「正在做什麼？」何をし（　）か。",
+      "answer": "ています",
+      "options": [
+        "ています",
+        "てあります",
+        "てみます"
+      ],
+      "explanation": "何をしていますか。",
+      "concept": "ています"
+    },
+    {
+      "qid": "15-q03",
+      "lesson": "15",
+      "type": "fill",
+      "question": "「吃吃看」：食べ（　）みます。",
+      "answer": "て",
+      "variants": [],
+      "explanation": "て形＋みます。",
+      "concept": "てみます"
+    },
+    {
+      "qid": "15-q04",
+      "lesson": "15",
+      "type": "choice",
+      "question": "「想吃吃看日本料理」：日本料理を食べて（　）です。",
+      "answer": "みたい",
+      "options": [
+        "みたい",
+        "みます",
+        "みた"
+      ],
+      "explanation": "てみたい 表想試。",
+      "concept": "てみます"
+    },
+    {
+      "qid": "15-q05",
+      "lesson": "15",
+      "type": "choice",
+      "question": "「吃飯前洗手」：ご飯を食べ（　）前に、手を洗います。",
+      "answer": "る",
+      "options": [
+        "る",
+        "た",
+        "て"
+      ],
+      "explanation": "前に 前用辭書形。",
+      "concept": "前に"
+    },
+    {
+      "qid": "15-q06",
+      "lesson": "15",
+      "type": "fill",
+      "question": "「回家之前去了超市」：うちへ帰（　）前に、スーパーへ行きました。",
+      "answer": "る",
+      "variants": [],
+      "explanation": "後句過去，前に 前仍用辭書形。",
+      "concept": "前に"
+    },
+    {
+      "qid": "15-q07",
+      "lesson": "15",
+      "type": "reorder",
+      "question": "組成「吃完早餐後刷牙」。",
+      "answer": "朝ご飯を 食べてから 歯を 磨きます",
+      "tokens": [
+        "朝ご飯を",
+        "食べてから",
+        "歯を",
+        "磨きます"
+      ],
+      "explanation": "てから 表接續流程。",
+      "concept": "てから"
+    },
+    {
+      "qid": "15-q08",
+      "lesson": "15",
+      "type": "choice",
+      "question": "「出門前看報紙」：うちを出る（　）、新聞を読みます。",
+      "answer": "前に",
+      "options": [
+        "前に",
+        "後で",
+        "から"
+      ],
+      "explanation": "辭書形＋前に。",
+      "concept": "前に"
+    },
+    {
+      "qid": "15-q09",
+      "lesson": "15",
+      "type": "choice",
+      "question": "過去進行「當時正在下雨」：雨が降っ（　）。",
+      "answer": "ていました",
+      "options": [
+        "ていました",
+        "ています",
+        "てみました"
+      ],
+      "explanation": "過去進行用ていました。",
+      "concept": "ています"
+    },
+    {
+      "qid": "15-q10",
+      "lesson": "15",
+      "type": "fill",
+      "question": "「用餐前」：食事の（　）。用平假名填。",
+      "answer": "まえ",
+      "variants": [
+        "前"
+      ],
+      "explanation": "名詞＋の前に。",
+      "concept": "前に"
+    },
+    {
+      "qid": "16-q01",
+      "lesson": "16",
+      "type": "choice",
+      "question": "對外人說「我哥哥」用？",
+      "answer": "兄",
+      "options": [
+        "兄",
+        "お兄さん",
+        "兄さん"
+      ],
+      "explanation": "自己家人用謙稱兄。",
+      "concept": "家人稱謂"
+    },
+    {
+      "qid": "16-q02",
+      "lesson": "16",
+      "type": "fill",
+      "question": "問對方父親年齡：「你父親幾歲？」お父さんはお（　）ですか。用平假名填。",
+      "answer": "いくつ",
+      "variants": [],
+      "explanation": "おいくつ 禮貌問年齡。",
+      "concept": "おいくつ"
+    },
+    {
+      "qid": "16-q03",
+      "lesson": "16",
+      "type": "choice",
+      "question": "「姐姐已經結婚了」：姉はもう結婚し（　）。",
+      "answer": "ています",
+      "options": [
+        "ています",
+        "てあります",
+        "てみます"
+      ],
+      "explanation": "狀態用ています。",
+      "concept": "ています狀態"
+    },
+    {
+      "qid": "16-q04",
+      "lesson": "16",
+      "type": "reorder",
+      "question": "組成「陳先生住在台北」。",
+      "answer": "陳さんは 台北に 住んでいます",
+      "tokens": [
+        "陳さんは",
+        "台北に",
+        "住んでいます"
+      ],
+      "explanation": "住んでいます 表居住狀態。",
+      "concept": "ています狀態"
+    },
+    {
+      "qid": "16-q05",
+      "lesson": "16",
+      "type": "choice",
+      "question": "「誰來了？」誰（　）来ましたか。",
+      "answer": "が",
+      "options": [
+        "が",
+        "は",
+        "を"
+      ],
+      "explanation": "疑問詞主語用が。",
+      "concept": "疑問詞が"
+    },
+    {
+      "qid": "16-q06",
+      "lesson": "16",
+      "type": "fill",
+      "question": "「不認識」：知り（　）。",
+      "answer": "ません",
+      "variants": [],
+      "explanation": "知りません 是固定否定。",
+      "concept": "知っています"
+    },
+    {
+      "qid": "16-q07",
+      "lesson": "16",
+      "type": "choice",
+      "question": "說對方姐姐用？",
+      "answer": "お姉さん",
+      "options": [
+        "お姉さん",
+        "姉",
+        "姉さん"
+      ],
+      "explanation": "對方家人加お。",
+      "concept": "家人稱謂"
+    },
+    {
+      "qid": "16-q08",
+      "lesson": "16",
+      "type": "reorder",
+      "question": "組成「你哥哥是銀行職員嗎？」",
+      "answer": "お兄さんは 銀行員ですか",
+      "tokens": [
+        "お兄さんは",
+        "銀行員ですか"
+      ],
+      "explanation": "對方哥哥用お兄さん。",
+      "concept": "家人稱謂"
+    },
+    {
+      "qid": "16-q09",
+      "lesson": "16",
+      "type": "choice",
+      "question": "「在銀行工作」：銀行で働い（　）。",
+      "answer": "ています",
+      "options": [
+        "ています",
+        "てあります",
+        "てみます"
+      ],
+      "explanation": "職業狀態用ています。",
+      "concept": "ています狀態"
+    },
+    {
+      "qid": "16-q10",
+      "lesson": "16",
+      "type": "fill",
+      "question": "「我父親」用平假名填讀音：",
+      "answer": "ちち",
+      "variants": [
+        "父"
+      ],
+      "explanation": "父 念ちち。",
+      "concept": "家人稱謂"
+    },
+    {
+      "qid": "17-q01",
+      "lesson": "17",
+      "type": "reorder",
+      "question": "組成「曾經看過歌舞伎」。",
+      "answer": "歌舞伎を 見たことが あります",
+      "tokens": [
+        "歌舞伎を",
+        "見たことが",
+        "あります"
+      ],
+      "explanation": "た形＋ことがあります。",
+      "concept": "たことがある"
+    },
+    {
+      "qid": "17-q02",
+      "lesson": "17",
+      "type": "choice",
+      "question": "「曾經去過日本嗎？」日本へ行っ（　）ことがありますか。",
+      "answer": "た",
+      "options": [
+        "た",
+        "て",
+        "る"
+      ],
+      "explanation": "た形＋ことがあります。",
+      "concept": "たことがある"
+    },
+    {
+      "qid": "17-q03",
+      "lesson": "17",
+      "type": "fill",
+      "question": "「才剛下課」：授業が終わった（　）です。用平假名填。",
+      "answer": "ばかり",
+      "variants": [],
+      "explanation": "たばかり 表剛發生。",
+      "concept": "たばかり"
+    },
+    {
+      "qid": "17-q04",
+      "lesson": "17",
+      "type": "choice",
+      "question": "「才一次而已（遺憾）」：一度（　）ありません。",
+      "answer": "しか",
+      "options": [
+        "しか",
+        "だけ",
+        "ぐらい"
+      ],
+      "explanation": "しか 接否定帶遺憾。",
+      "concept": "だけ・しか"
+    },
+    {
+      "qid": "17-q05",
+      "lesson": "17",
+      "type": "choice",
+      "question": "「只有一次（中立）」：一度（　）あります。",
+      "answer": "だけ",
+      "options": [
+        "だけ",
+        "しか",
+        "ばかり"
+      ],
+      "explanation": "だけ 接肯定。",
+      "concept": "だけ・しか"
+    },
+    {
+      "qid": "17-q06",
+      "lesson": "17",
+      "type": "reorder",
+      "question": "組成「我點鰻魚飯」。",
+      "answer": "私は うな重に します",
+      "tokens": [
+        "私は",
+        "うな重に",
+        "します"
+      ],
+      "explanation": "決定用にします。",
+      "concept": "にする"
+    },
+    {
+      "qid": "17-q07",
+      "lesson": "17",
+      "type": "choice",
+      "question": "「要點什麼？」何（　）しましょうか。",
+      "answer": "に",
+      "options": [
+        "に",
+        "を",
+        "が"
+      ],
+      "explanation": "何にしましょうか。",
+      "concept": "にする"
+    },
+    {
+      "qid": "17-q08",
+      "lesson": "17",
+      "type": "fill",
+      "question": "「習慣日本生活」：日本の生活（　）慣れました。",
+      "answer": "に",
+      "variants": [],
+      "explanation": "慣れる 前用に。",
+      "concept": "に慣れる"
+    },
+    {
+      "qid": "17-q09",
+      "lesson": "17",
+      "type": "choice",
+      "question": "問具體時間「什麼時候看的？」正確說法是？",
+      "answer": "いつ見ましたか",
+      "options": [
+        "いつ見ましたか",
+        "いつ見たことがありますか",
+        "いつ見ていますか"
+      ],
+      "explanation": "問いつ用ました。",
+      "concept": "たことがある"
+    },
+    {
+      "qid": "17-q10",
+      "lesson": "17",
+      "type": "choice",
+      "question": "「不太懂」：あまりよく分かり（　）。",
+      "answer": "ません",
+      "options": [
+        "ません",
+        "ます",
+        "ました"
+      ],
+      "explanation": "あまり 接否定。",
+      "concept": "あまり・よく"
+    },
+    {
+      "qid": "18-q01",
+      "lesson": "18",
+      "type": "choice",
+      "question": "「我覺得鈴木先生很認真」：鈴木さんはまじめ（　）と思います。",
+      "answer": "だ",
+      "options": [
+        "だ",
+        "です",
+        "な"
+      ],
+      "explanation": "名詞・な形普通體加だ。",
+      "concept": "と思います"
+    },
+    {
+      "qid": "18-q02",
+      "lesson": "18",
+      "type": "fill",
+      "question": "「我覺得有點奇怪」：ちょっとおかしいと（　）ます。用平假名填。",
+      "answer": "おもい",
+      "variants": [
+        "思い"
+      ],
+      "explanation": "思います 念おもいます。",
+      "concept": "と思います"
+    },
+    {
+      "qid": "18-q03",
+      "lesson": "18",
+      "type": "reorder",
+      "question": "組成「我覺得那個節目很有趣」。",
+      "answer": "その番組は おもしろいと 思います",
+      "tokens": [
+        "その番組は",
+        "おもしろいと",
+        "思います"
+      ],
+      "explanation": "普通體＋と思います。",
+      "concept": "と思います"
+    },
+    {
+      "qid": "18-q04",
+      "lesson": "18",
+      "type": "choice",
+      "question": "大範圍話題「關於日本料理」：日本料理（　）、どう思いますか。",
+      "answer": "について",
+      "options": [
+        "について",
+        "を",
+        "に"
+      ],
+      "explanation": "大話題用について。",
+      "concept": "について"
+    },
+    {
+      "qid": "18-q05",
+      "lesson": "18",
+      "type": "choice",
+      "question": "「因為有空所以去」：暇（　）行きます。",
+      "answer": "だから",
+      "options": [
+        "だから",
+        "ですから",
+        "なから"
+      ],
+      "explanation": "な形普通體＋から。",
+      "concept": "から・けど"
+    },
+    {
+      "qid": "18-q06",
+      "lesson": "18",
+      "type": "fill",
+      "question": "「好吃但有點辣」：美味しい（　）、ちょっと辛いです。",
+      "answer": "けど",
+      "variants": [],
+      "explanation": "けど 表轉折。",
+      "concept": "から・けど"
+    },
+    {
+      "qid": "18-q07",
+      "lesson": "18",
+      "type": "choice",
+      "question": "「用日文說話很有趣」：日本語で話す（　）おもしろいです。",
+      "answer": "のは",
+      "options": [
+        "のは",
+        "のが",
+        "のを"
+      ],
+      "explanation": "辭書形＋のは 名詞化。",
+      "concept": "のは"
+    },
+    {
+      "qid": "18-q08",
+      "lesson": "18",
+      "type": "reorder",
+      "question": "組成「紅蘿蔔對眼睛好」。",
+      "answer": "ニンジンは 目に いいです",
+      "tokens": [
+        "ニンジンは",
+        "目に",
+        "いいです"
+      ],
+      "explanation": "～にいい 表對…有益。",
+      "concept": "にいい"
+    },
+    {
+      "qid": "18-q09",
+      "lesson": "18",
+      "type": "choice",
+      "question": "「因為颱風學校停課」：台風（　）学校は休みでした。",
+      "answer": "で",
+      "options": [
+        "で",
+        "を",
+        "へ"
+      ],
+      "explanation": "で 表原因。",
+      "concept": "で原因"
+    },
+    {
+      "qid": "18-q10",
+      "lesson": "18",
+      "type": "choice",
+      "question": "普通體「不熱」是？",
+      "answer": "暑くない",
+      "options": [
+        "暑くない",
+        "暑くないです",
+        "暑くありません"
+      ],
+      "explanation": "普通體否定くない。",
+      "concept": "普通體"
+    }
+  ]
+}
