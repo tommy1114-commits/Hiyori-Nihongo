@@ -1,4 +1,10 @@
-const eq=(x,y)=>JSON.stringify(x)===JSON.stringify(y)
+// PostgreSQL jsonb can reorder object fields; array order is significant.
+function eq(x,y){
+ if(x===y)return true
+ if(!x||!y||typeof x!=='object'||typeof y!=='object'||Array.isArray(x)!==Array.isArray(y))return false
+ const keys=Object.keys(x)
+ return keys.length===Object.keys(y).length&&keys.every(k=>Object.hasOwn(y,k)&&eq(x[k],y[k]))
+}
 function mergeData(base,here,there){
  if(!there)return here
  if(eq(here,base))return there
@@ -52,14 +58,50 @@ function pendingSync(){
  queued=true;cloudLabel('等待同步');clearTimeout(cloudTimer)
  cloudTimer=setTimeout(syncNow,750)
 }
+function hasProgress(x){
+ return !!(x&&(x.migrated||x.legacy||x.marks?.length||['days','draft','ink','cardInk','history','wrong'].some(k=>Object.keys(x[k]||{}).length)||
+ x.last?.some(Boolean)||Object.values(x.courses||{}).some(v=>v.read?.length||v.weak?.length||v.at?.some(Boolean)||['memory','answers','talk'].some(k=>Object.keys(v[k]||{}).length))))
+}
+function localSource(){
+ const raw=localStorage.getItem(localKey)
+ const source=raw?JSON.parse(raw):null
+ if(!source)return null
+ const prefix=localKey+'.cardInk.'
+ const ink=Object.fromEntries(Object.keys(localStorage).filter(k=>k.startsWith(prefix)&&k!==prefix+'touch').map(k=>[k.slice(prefix.length),localStorage.getItem(k)]))
+ if(Object.keys(ink).length)source.cardInk=ink
+ return hasProgress(source)?source:null
+}
+function progressSummary(data){
+ return '第 '+(data.last[0]+1)+' 課 · 已讀 '+Object.values(data.courses).reduce((s,c)=>s+c.read.length,0)+' 項 · 收藏與標記 '+data.marks.length+' 筆'
+}
 function snapshot(){
  const {size,voice,rate,hide,hideTr,batch,...data}=db
- return JSON.parse(JSON.stringify(data))
+ const ink=collectInk()
+ delete ink.touch
+ if(Object.keys(ink).length)data.cardInk=ink
+ return structuredClone(data)
 }
 function applySnapshot(data){
  const {size,voice,rate,hide,hideTr,batch}=db
- db={...structuredClone(data),size,voice,rate,hide,hideTr,batch}
- localStorage[studyKey]=JSON.stringify(db)
+ const {cardInk={},...progress}=structuredClone(data)
+ const next={...progress,size,voice,rate,hide,hideTr,batch}
+ const previous=collectInk()
+ const raw=localStorage.getItem(studyKey)
+ try{
+  for(const [key,value] of Object.entries(cardInk)){
+   if(!/^\d+-\d+$/.test(key)||typeof value!=='string'||!Array.isArray(JSON.parse(value)))throw Error('ink')
+   localStorage.setItem(inkPrefix+key,value)
+  }
+  localStorage.setItem(studyKey,JSON.stringify(next))
+  for(const key of Object.keys(previous))if(key!=='touch'&&!Object.hasOwn(cardInk,key))localStorage.removeItem(inkPrefix+key)
+ }catch(e){
+  for(const key of Object.keys(cardInk))localStorage.removeItem(inkPrefix+key)
+  if(raw===null)localStorage.removeItem(studyKey);else localStorage.setItem(studyKey,raw)
+  for(const [key,value] of Object.entries(previous))localStorage.setItem(inkPrefix+key,value)
+  throw e
+ }
+ cardInkCache.clear()
+ db=next
  p=state(n)
  if(!modal.open&&!document.querySelector('textarea:focus,.ink canvas:not([hidden]),.card-writing.is-drawing')&&audioPlayer.paused&&!synth?.speaking&&!document.querySelector('#record0')&&!getSelection()?.toString()&&!markDraft&&!markDrag){
   if(page==='lesson'&&t===1){flip=false;batchFromCloud()}
@@ -67,43 +109,76 @@ function applySnapshot(data){
  }
 }
 function batchFromCloud(){if(!review)batch=p.session||0}
-async function syncNow(){
- if(guestMode||!started)return
+let offeredLocal=false
+async function bringLocal(){
+ if(!signedIn||busy)return toast('請等同步完成後再試。')
+ if(!localSource())return toast('這個瀏覽器沒有可帶入的本機進度。')
+ offeredLocal=false
+ await syncNow(true)
+}
+async function syncNow(manual=false){
+ if(!signedIn||!started)return
  if(busy){queued=true;return}
  busy=true;queued=false
  try{
-  let headers=cloudVersion?{'x-version':cloudVersion}:{}
-  const r=await progressRequest({cache:'no-store',headers,signal:AbortSignal.timeout(15000)})
-  if(!r.ok)throw Error('read')
+  const headers=cloudVersion?{'x-version':cloudVersion}:{}
+  const r=await progressRequest({headers})
   const remote=r.status===204?{version:cloudVersion,data:cloudBase}:await r.json()
   const local=snapshot()
-  let data=mergeData(cloudBase,local,remote.data)
-  if(!eq(local,data)){
+  const empty=!hasProgress(local)&&!hasProgress(remote.data)&&!hasProgress(cloudBase)
+  if(manual===true&&!empty)toast('已有帳號進度，未匯入或覆蓋。')
+  if(empty){
+   const source=!offeredLocal&&localSource()
+   if(!source){cloudLabel('已同步');return}
+   offeredLocal=true
+   if(!confirm('此帳號沒有學習進度。要將本機紀錄複製到以下 Google 帳號嗎？\n'+account.user.email+'\n'+progressSummary(source)+'\n原本的本機資料會保留。取消後可從設定帶入。')){
+    cloudLabel('已同步');return
+   }
+   const {size,voice,rate,hide,hideTr,batch,...progress}=source
+   const w=await progressRequest({body:JSON.stringify({version:remote.version,data:progress})})
+   if(w.status===409){queued=true;toast('雲端已有更新，已停止搬移。');return}
+   if(!w.ok)throw Error('write')
+   const version=(await w.json()).version
+   if(!eq(local,snapshot())){queued=true;return}
+   if(localStorage[studyKey])localStorage[studyKey+'.beforeCloud']=localStorage[studyKey]
+   Object.assign(db,{size,voice,rate,hide,hideTr,batch})
+   applySnapshot(progress)
+   cloudVersion=version;cloudBase=progress
+   localStorage[studyKey+'.cloud']=JSON.stringify({version,data:progress})
+   toast('已複製本機紀錄，原檔仍保留。')
+  }else{
+   if(cloudVersion&&!remote.version)throw Error('missing')
+   if(document.querySelector('.card-writing.is-drawing,textarea:focus')||markDraft||markDrag){cloudLabel('編輯完成後同步');return}
+   const data=mergeData(cloudBase,local,remote.data)
+   if(!eq(local,data)){
     if(!localStorage[studyKey+'.beforeCloud'])localStorage[studyKey+'.beforeCloud']=JSON.stringify(db)
     applySnapshot(data)
-  }
-  let version=remote.version
-  if(!eq(data,remote.data)){
+   }
+   let version=remote.version
+   if(!eq(data,remote.data)){
     cloudLabel('正在同步')
-    const w=await progressRequest({method:'POST',headers:{'content-type':'application/json','x-hiyori':'sync'},body:JSON.stringify({version,data}),signal:AbortSignal.timeout(15000)})
+    const w=await progressRequest({body:JSON.stringify({version,data})})
     if(w.status===409){queued=true;return}
     if(!w.ok)throw Error('write')
     version=(await w.json()).version
+   }
+   if(version!==cloudVersion)localStorage[studyKey+'.cloud']=JSON.stringify({version,data})
+   cloudVersion=version;cloudBase=data
   }
-  cloudVersion=version;cloudBase=data
-  localStorage[studyKey+'.cloud']=JSON.stringify({version,data})
   cloudLabel(queued?'等待同步':'已同步')
- }catch(e){cloudLabel('同步未完成，將自動重試')}
- finally{busy=false;if(queued)pendingSync()}
+ }catch(e){
+  cloudLabel(e.name==='QuotaExceededError'?'空間不足，請先匯出備份':e.message==='session'?'請重新登入 Google':'同步未完成，將自動重試')
+ }finally{busy=false;if(queued)pendingSync()}
 }
 function launchSync(){
+ if(loginNotice)toast(loginNotice)
  if(!guestMode&&!signedIn){cloudLabel('本機儲存 · 請定期匯出備份');return}
  if(guestMode){cloudLabel('訪客模式 · 不同步');return}
  const cached=JSON.parse(localStorage[studyKey+'.cloud']||'null')
  cloudBase=cached?.data;cloudVersion=cached?.version
  if(!cloudBase){
   if(localStorage[studyKey]&&!localStorage[studyKey+'.beforeCloud'])localStorage[studyKey+'.beforeCloud']=localStorage[studyKey]
-  if(!db.migrated&&!db.marks.length&&!Object.keys(db.days).length&&!Object.keys(db.draft).length&&!Object.values(db.courses).some(x=>x.read.length||Object.keys(x.memory).length||Object.keys(x.answers).length||Object.keys(x.talk).length))cloudBase=snapshot()
+  if(!hasProgress(snapshot()))cloudBase=snapshot()
  }
  started=true
  syncNow()
@@ -157,7 +232,7 @@ async function verifyBackup(){
   const r=await progressRequest({cache:'no-store'})
   if(!r.ok)throw Error()
   const {data}=await r.json()
-  if(!data){el.textContent='尚未建立雲端備份';return}
+  if(!data){el.textContent='尚未建立雲端備份。若有本機進度，請按「帶入本機紀錄」。';return}
   const count=Object.values(data.courses).reduce((a,b)=>a+b.read.length,0)
   el.textContent=(eq(data,snapshot())?'雲端與本機一致':'雲端與本機有差異')+' · 已讀 '+count+' 個重點，收藏與標記 '+data.marks.length+' 筆'
  }catch{el.textContent='目前無法讀取雲端，請檢查網路或重新登入。'}
