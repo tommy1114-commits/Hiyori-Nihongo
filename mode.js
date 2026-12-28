@@ -1,6 +1,6 @@
 function modeBar(){
  const action=guestMode?btn('返回個人學習','switchStudyMode(false)','flat mode-action','user-round'):btn('訪客練習','switchStudyMode(true)','flat mode-action','users')+(signedIn?btn('登出','signOut()','flat mode-action'):cloudURL&&publicKey?btn('雲端登入','signIn()','flat mode-action'):'')
- const copy=btn('複製訪客連結','copyGuestLink()','flat mode-action','link')
+ const copy=(!guestMode&&!signedIn&&page==='home'&&!studyStore.getItem(studyKey)?btn('還原舊站紀錄','showPrivateRestore()','flat mode-action','upload'):'')+btn('複製訪客連結','copyGuestLink()','flat mode-action','link')
  return '<div class="mode-bar '+(guestMode?'is-guest':'')+'"><div class="mode-inner"><span class="mode-label">'+ic(guestMode?'users':'user-round')+'<b>'+(guestMode?'訪客模式':'個人模式')+'</b><span>'+(guestMode?'僅保留在本分頁，不影響個人紀錄':''+(signedIn?esc(account.user.email):'僅儲存在此瀏覽器')+'')+'</span></span><div class="mode-actions">'+action+copy+'</div></div></div>'
 }
 function switchStudyMode(toGuest){
