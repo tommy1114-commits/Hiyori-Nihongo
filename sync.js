@@ -59,7 +59,7 @@ function pendingSync(){
  cloudTimer=setTimeout(syncNow,750)
 }
 function hasProgress(x){
- return !!(x&&(x.migrated||x.legacy||x.marks?.length||['days','draft','ink','cardInk','history','wrong','enrichment'].some(k=>Object.keys(x[k]||{}).length)||
+ return !!(x&&(x.migrated||x.legacy||x.marks?.length||['days','draft','ink','cardInk','history','wrong','enrichment','travel'].some(k=>Object.keys(x[k]||{}).length)||
  x.last?.some(Boolean)||Object.values(x.courses||{}).some(v=>v.read?.length||v.weak?.length||v.at?.some(Boolean)||['memory','answers','talk'].some(k=>Object.keys(v[k]||{}).length))))
 }
 function localSource(){
@@ -196,15 +196,15 @@ function previewLesson(i){playClip('p0',L[i].points[0].japanesePlain,null,null,t
 const audioPacks=new Map()
 function getAudioPack(url){
  if(!audioPacks.has(url)){
-  const request=fetch(url).then(r=>{if(!r.ok)throw Error('audio');return r.json()}).catch(e=>{audioPacks.delete(url);throw e})
+  const request=fetch(url.startsWith('voice-')?url+'?v=nemo2':url).then(r=>{if(!r.ok)throw Error('audio');return r.json()}).catch(e=>{audioPacks.delete(url);throw e})
   audioPacks.set(url,request)
   if(audioPacks.size>4)audioPacks.delete(audioPacks.keys().next().value)
  }
  return audioPacks.get(url)
 }
-async function playClip(item,text,end,el,force=false,lessonNo=0){
+async function playClip(item,text,end,el,force=false,lessonNo=0,pack=null){
  const lesson=force?lessonNo:n
- const original=originalTrack(lesson,item)
+ const original=pack?null:originalTrack(lesson,item)
  const file=original||item
  stop()
  const id=token
@@ -224,7 +224,7 @@ async function playClip(item,text,end,el,force=false,lessonNo=0){
   if(end)setTimeout(()=>{if(id===token)end()},800)
  }
  try{
-  const tracks=await getAudioPack(original?'audio.json':'voice-'+L[lesson].id+'.json')
+  const tracks=await getAudioPack(pack||(original?'audio.json':'voice-'+L[lesson].id+'.json'))
   if(id!==token)return
   if(!tracks[file+'.mp3'])throw Error()
   audioPlayer.src='data:audio/mpeg;base64,'+tracks[file+'.mp3']

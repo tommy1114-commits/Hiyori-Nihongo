@@ -152,3 +152,90 @@ aside.touch-mark-toolbar .mark-quote{max-width:100%}
 }
 
 .edition-entry{scroll-margin-top:12px}.edition-view :is(button,summary,input){scroll-margin-block:7rem}
+
+/* Inked destination stamps on warm postcard stock */
+.travel-strip,.trip-destination,.travel-fold,.trip-totals,.station{
+ background-color:#fffaf0;
+ background-image:repeating-linear-gradient(0deg,transparent 0 28px,#a78b5c13 28px 29px);
+ border:var(--b);border-radius:18px
+}
+.travel-strip,.trip-destination{display:flex;gap:1.05rem;align-items:center;padding:1rem 1.2rem;box-shadow:0 3px var(--ink)}
+.travel-strip{margin-bottom:1.25rem}
+.travel-strip .trip-lead{flex:1;min-width:0}
+.trip-lead h2{display:block;line-height:1.5;margin:.2rem 0}
+.trip-lead small,.trip-destination small{color:#7a4227;letter-spacing:.06em;font-weight:700}
+.trip-actions{display:flex;align-items:center;gap:.75rem;flex-wrap:wrap}
+.trip-actions button.primary,.trip-room .primary{background:#9c3526}
+.trip-actions .flat{color:#753025}
+.postmark{--inkpad:#a42d1f;width:4.75rem;aspect-ratio:1;flex-shrink:0;border:3px double currentColor;border-radius:50%;color:var(--inkpad);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.12rem;line-height:1.05;transform:rotate(-8deg);outline:1px solid currentColor;outline-offset:-.36rem;font-family:"Yu Mincho","Microsoft JhengHei",serif}
+.postmark.mark0,.postmark.mark4{--inkpad:#20558a}
+.postmark.mark2,.postmark.mark6{--inkpad:#19664f}
+.postmark.mark3,.postmark.mark7{--inkpad:#794979}
+.postmark span{font:bold .51rem/1.15 monospace;letter-spacing:.06em}
+.postmark svg{width:1.8rem;height:1.8rem;stroke-width:1.7}
+.postmark b{font-size:.73rem}
+.postmark:not(.stamped){border:2px dashed currentColor;outline:none;color:#6e665a}
+.travel-strip .postmark:not(.stamped),.trip-destination .postmark:not(.stamped){color:var(--inkpad)}
+.journal{margin:auto;max-width:990px}
+.trip-totals{display:grid;grid-template-columns:repeat(3,1fr);padding:1rem 0;text-align:center;background:#f8edd6}
+.trip-totals div{font-size:.78rem}
+.trip-totals div+div{border-left:1px dashed #826b45}
+.trip-totals b{display:block;font-size:1.42rem;font-variant-numeric:tabular-nums}
+.travel-fold{padding:.65rem 1rem;background:white}
+.travel-fold summary,.trip-room summary{cursor:pointer;font-weight:bold;min-height:44px;line-height:44px}
+.medals{display:grid;grid-template-columns:1fr 1fr;gap:.55rem}
+.medals>div,.travel-dates>div{display:flex;gap:.65rem;align-items:center;border-top:1px dashed #b8ac9c;padding:.6rem 0;flex-wrap:wrap}
+.medals svg{width:1.6rem;height:1.6rem}
+.medals small{display:block;color:#505969}
+.medals .achieved{color:#17634e}
+.travel-dates{max-height:18rem;overflow:auto}
+.travel-dates button{color:var(--deep);text-decoration:underline;text-underline-offset:.22em}
+.trip-filters select{min-height:44px;font-size:.85rem}
+.stamp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(8.7rem,100%),1fr));gap:.8rem}
+.station{flex-direction:column;padding:1rem .3rem;gap:.55rem;font-size:.83rem}
+.station small{font-size:.69rem;color:#60523b}
+.trip-room{max-width:680px;margin:auto}
+.trip-room .trip-destination{justify-content:center;gap:1.45rem}
+.trip-destination h1{line-height:1.25;margin:.2rem 0}
+.trip-room .trip-options{display:grid;gap:.65rem}
+.trip-options button{min-height:52px;line-height:1.65;font-size:1rem}
+.trip-options .try-again{box-shadow:none;background:#f3f1eb;border-style:dashed}
+.trip-room .blank{white-space:nowrap;color:#91402a;border-bottom:2px solid}
+.trip-room .trip-earned{color:#086045;font-weight:bold}
+.trip-room #tripFeedback:empty{display:none}
+.trip-room #tripFeedback{color:#75402b}
+.trip-room .jp,.station{overflow-wrap:anywhere}
+:is(.travel-strip,.trip-room,.journal) :is(button,summary,select):focus-visible{outline:3px solid #3155be;outline-offset:3px}
+:is(.journal,.trip-room) [tabindex="-1"]:focus{outline:none}
+@media(max-width:900px){
+ .trip-actions{flex-direction:column;gap:.2rem}
+}
+@media(max-width:640px){
+ .travel-strip{display:grid;grid-template-columns:auto 1fr;gap:.7rem;padding:.85rem}
+ .trip-actions{grid-column:1/-1;flex-direction:row;gap:.35rem;justify-content:space-around}
+ .trip-actions button{font-size:.78rem;padding:.4rem}
+ .trip-lead h2{font-size:1rem}
+ .trip-totals b{font-size:1.15rem}
+ .medals{grid-template-columns:1fr}
+ .stamp-grid{grid-template-columns:1fr 1fr;gap:.6rem}
+ .trip-room .card{padding:.9rem}
+ .trip-room .trip-destination{gap:.75rem}
+ .trip-room h1{font-size:1.36rem}
+ .trip-room .row{gap:.3rem}
+ .trip-room,.journal{padding-bottom:4rem}
+}
+@media(prefers-reduced-motion:no-preference){
+ .trip-room:has(#arrived) .postmark{animation:inkPress .32s ease-out}
+ @keyframes inkPress{from{opacity:0;transform:scale(1.32) rotate(-14deg)}to{opacity:1;transform:scale(1) rotate(-8deg)}}
+}
+.trip-letter{border-top:1px dashed #a47650;border-bottom:1px dashed #a47650;background:#fff9ec;padding:.8rem 1rem;line-height:1.7;font-size:.92rem}
+.trip-letter small{color:#864031;font-weight:bold;letter-spacing:.09em}
+.travel-page footer{position:static;display:flex;align-items:center;justify-content:center;gap:.75rem;padding:0 10px 6rem}
+.travel-page main{padding-bottom:1rem}
+.travel-page .trip-room,.travel-page .journal{padding-bottom:1rem}
+.trip-filters select{width:auto;flex:1 1 auto}
+.trip-options button:focus-visible{outline-offset:3px}
+@media(max-width:480px){.trip-filters{gap:.32rem}.trip-filters select{padding:.35rem;font-size:.78rem}}
+.postcard-scene{width:100%;height:auto;display:block;box-sizing:border-box;border:2px solid var(--ink);border-radius:10px;margin-bottom:.8rem;stroke-width:2.4}
+.trip-letter{padding:1rem;border:1px solid #ddc7a1;border-radius:14px;box-shadow:0 3px #efe3ce}
+.trip-room .trip-letter p{font-size:.95rem}
