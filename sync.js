@@ -59,7 +59,7 @@ function pendingSync(){
  cloudTimer=setTimeout(syncNow,750)
 }
 function hasProgress(x){
- return !!(x&&(x.migrated||x.legacy||x.marks?.length||['days','draft','ink','cardInk','history','wrong'].some(k=>Object.keys(x[k]||{}).length)||
+ return !!(x&&(x.migrated||x.legacy||x.marks?.length||['days','draft','ink','cardInk','history','wrong','enrichment'].some(k=>Object.keys(x[k]||{}).length)||
  x.last?.some(Boolean)||Object.values(x.courses||{}).some(v=>v.read?.length||v.weak?.length||v.at?.some(Boolean)||['memory','answers','talk'].some(k=>Object.keys(v[k]||{}).length))))
 }
 function localSource(){
@@ -190,13 +190,22 @@ function launchSync(){
 const audioPlayer=new Audio()
 audioPlayer.setAttribute('playsinline','')
 const audioIndex={"Aa0":"a0","Aa1":"a1","Aa2":"a2","Aa3":"a3","Ac0":"c0","Ac1":"c1","Ac10":"c10","Ac11":"c11","Ac12":"c12","Ac13":"c13","Ac14":"c14","Ac15":"c15","Ac16":"c16","Ac17":"c17","Ac18":"c18","Ac19":"c19","Ac2":"c2","Ac20":"c20","Ac21":"c21","Ac22":"c22","Ac23":"c23","Ac24":"c24","Ac25":"c25","Ac26":"c26","Ac27":"c27","Ac28":"c28","Ac29":"c29","Ac3":"c3","Ac4":"c4","Ac45":"c45","Ac46":"c46","Ac47":"c47","Ac48":"c48","Ac49":"c49","Ac5":"c5","Ac50":"c50","Ac51":"c51","Ac52":"c52","Ac53":"c53","Ac54":"c53","Ac55":"c55","Ac56":"c56","Ac57":"c57","Ac58":"c58","Ac59":"c59","Ac6":"c6","Ac7":"c7","Ac8":"c8","Ac9":"c9","Ap0":"p0","Ap1":"p1","Ap2":"p2","Ap3":"p3","Ap4":"p4","Ap5":"p5","At0":"t0","At1":"t1","At2":"t2","At3":"t3","Ba1":"Ba1","Ba2":"Ba2","Ba3":"Ba3","Bc0":"Bc0","Bc1":"Bc1","Bc10":"Bc10","Bc11":"Bc11","Bc12":"Bc12","Bc13":"Bc13","Bc14":"Bc14","Bc15":"Bc15","Bc16":"Bc16","Bc17":"Bc17","Bc18":"Bc18","Bc19":"Bc19","Bc2":"Bc2","Bc20":"Bc20","Bc21":"Bc21","Bc22":"Bc22","Bc23":"Bc23","Bc24":"Bc24","Bc25":"Bc25","Bc26":"Bc26","Bc27":"Bc27","Bc28":"Bc28","Bc29":"Bc29","Bc3":"Bc3","Bc30":"Bc30","Bc31":"Bc31","Bc32":"Bc32","Bc33":"Bc33","Bc34":"Bc34","Bc35":"Bc35","Bc36":"Bc36","Bc37":"Bc37","Bc38":"Bc38","Bc39":"Bc39","Bc4":"Bc4","Bc40":"Bc40","Bc41":"Bc8","Bc42":"Bc42","Bc43":"Bc43","Bc44":"Bc44","Bc45":"Bc45","Bc46":"Bc46","Bc47":"Bc47","Bc48":"Bc48","Bc5":"Bc5","Bc6":"Bc6","Bc7":"Bc7","Bc8":"Bc8","Bc9":"Bc9","Bp0":"Bp0","Bp1":"Bp1","Bp2":"Bp2","Bp3":"Bp3","Bp4":"Bp4","Bt0":"Bt0","Bt1":"Bt1","Bt2":"Bt2","Bt3":"Bt3","Ca0":"Ca0","Ca1":"Ca1","Ca2":"Ca2","Ca3":"Ca3","Cc0":"Cc0","Cc1":"Cc1","Cc10":"Bc27","Cc11":"Cc11","Cc12":"Cc12","Cc13":"Cc13","Cc14":"Cc14","Cc15":"Cc15","Cc16":"Cc16","Cc17":"Cc17","Cc18":"Cc18","Cc19":"Cc19","Cc2":"Cc2","Cc20":"Cc20","Cc21":"Cc21","Cc22":"Cc22","Cc23":"Cc23","Cc24":"Cc24","Cc25":"Cc25","Cc26":"Cc26","Cc27":"Cc27","Cc28":"Cc28","Cc29":"Cc29","Cc3":"Cc3","Cc30":"Cc30","Cc31":"Cc31","Cc32":"Cc32","Cc33":"Cc33","Cc34":"Cc34","Cc35":"Cc35","Cc36":"Cc36","Cc37":"Cc37","Cc38":"Cc38","Cc39":"Cc39","Cc4":"Cc4","Cc40":"Cc40","Cc41":"Cc41","Cc42":"Cc42","Cc43":"Cc43","Cc44":"Cc44","Cc45":"Cc45","Cc46":"Cc46","Cc47":"Cc47","Cc48":"Bc6","Cc49":"Cc49","Cc5":"Cc5","Cc50":"Cc50","Cc51":"Cc51","Cc52":"Cc52","Cc53":"Cc53","Cc54":"Cc54","Cc55":"Cc55","Cc56":"Cc56","Cc57":"Cc57","Cc58":"Cc58","Cc59":"Cc59","Cc6":"Cc6","Cc60":"Cc60","Cc61":"Cc61","Cc62":"Cc62","Cc63":"Cc63","Cc64":"Cc64","Cc65":"Cc61","Cc66":"Cc66","Cc7":"Cc7","Cc8":"Cc8","Cc9":"Cc9","Cp0":"Cp0","Cp1":"Cp1","Cp2":"Cp2","Cp3":"Cp3","Ct0":"Ct0","Ct1":"Ct1","Ct2":"Ct2","Ct3":"Ct3","Da0":"Da0","Da1":"Da1","Da2":"Da2","Da3":"Da3","Dc0":"Dc0","Dc1":"Dc1","Dc10":"Dc10","Dc100":"Dc100","Dc101":"Dc101","Dc11":"Dc11","Dc12":"Dc12","Dc13":"Dc13","Dc14":"Dc14","Dc15":"Dc15","Dc16":"Dc16","Dc17":"Dc17","Dc18":"Dc18","Dc19":"Dc19","Dc2":"Dc2","Dc20":"Dc20","Dc21":"Dc21","Dc22":"Dc22","Dc23":"Dc23","Dc24":"Dc24","Dc25":"Dc25","Dc26":"Dc26","Dc27":"Dc27","Dc28":"Dc28","Dc29":"Dc29","Dc3":"Dc3","Dc30":"Dc30","Dc31":"Dc31","Dc32":"Dc32","Dc33":"Dc33","Dc34":"Dc34","Dc35":"Dc35","Dc36":"Dc36","Dc37":"Dc37","Dc38":"Dc38","Dc39":"Dc39","Dc4":"Dc4","Dc40":"Dc40","Dc41":"Dc41","Dc42":"Dc42","Dc43":"Dc43","Dc44":"Dc44","Dc45":"Dc45","Dc46":"Dc46","Dc47":"Dc47","Dc48":"Dc48","Dc49":"Dc49","Dc5":"Dc5","Dc50":"Dc50","Dc51":"Dc51","Dc52":"Dc52","Dc53":"Dc53","Dc54":"Dc54","Dc55":"Dc55","Dc56":"Dc56","Dc57":"Dc57","Dc58":"Dc58","Dc59":"Dc59","Dc6":"Dc6","Dc60":"Dc60","Dc61":"Dc61","Dc62":"Dc62","Dc63":"Dc63","Dc64":"Bc30","Dc65":"Dc65","Dc66":"Dc66","Dc67":"Dc67","Dc68":"Dc68","Dc69":"Dc69","Dc7":"Dc7","Dc70":"Dc2","Dc71":"Dc3","Dc72":"Dc4","Dc73":"Dc73","Dc74":"Dc5","Dc75":"Dc75","Dc76":"Dc76","Dc77":"Dc77","Dc78":"Dc78","Dc79":"Dc79","Dc8":"Dc8","Dc80":"Dc80","Dc81":"Dc81","Dc82":"Dc82","Dc83":"Dc83","Dc84":"Dc84","Dc85":"Dc85","Dc86":"Dc86","Dc87":"Dc87","Dc88":"Dc88","Dc89":"Dc89","Dc9":"Dc9","Dc90":"Dc90","Dc91":"Dc91","Dc92":"Dc92","Dc93":"Dc93","Dc94":"Dc94","Dc95":"Dc95","Dc96":"Dc96","Dc97":"Dc97","Dc98":"Dc98","Dc99":"Dc99","Dp0":"Dp0","Dp1":"Dp1","Dp2":"Dp2","Dp3":"Dp3","Dp4":"Dp4","Dt0":"Dt0","Dt1":"Dt1","Dt2":"Dt2","Dt3":"Dt3"}
-function audioLabel(id){return audioIndex['ABCD'[n]+id]?'男聲音檔':'裝置語音'}
+function originalTrack(i,id){return i<4?audioIndex['ABCD'[i]+id]:null}
+function audioLabel(id){return originalTrack(n,id)?'男聲音檔':'合成男聲'}
 function previewLesson(i){playClip('p0',L[i].points[0].japanesePlain,null,null,true,i)}
-let tracksPromise
+const audioPacks=new Map()
+function getAudioPack(url){
+ if(!audioPacks.has(url)){
+  const request=fetch(url).then(r=>{if(!r.ok)throw Error('audio');return r.json()}).catch(e=>{audioPacks.delete(url);throw e})
+  audioPacks.set(url,request)
+  if(audioPacks.size>4)audioPacks.delete(audioPacks.keys().next().value)
+ }
+ return audioPacks.get(url)
+}
 async function playClip(item,text,end,el,force=false,lessonNo=0){
  const lesson=force?lessonNo:n
- const file=audioIndex['ABCD'[lesson]+item]
- if(!file)return speak(text.replace(/[［］~～]/g,''),end,el)
+ const original=originalTrack(lesson,item)
+ const file=original||item
  stop()
  const id=token
  let handled=false
@@ -215,12 +224,11 @@ async function playClip(item,text,end,el,force=false,lessonNo=0){
   if(end)setTimeout(()=>{if(id===token)end()},800)
  }
  try{
-  tracksPromise??=fetch('audio.json').then(r=>r.json())
-  const tracks=await tracksPromise
+  const tracks=await getAudioPack(original?'audio.json':'voice-'+L[lesson].id+'.json')
   if(id!==token)return
   if(!tracks[file+'.mp3'])throw Error()
   audioPlayer.src='data:audio/mpeg;base64,'+tracks[file+'.mp3']
- }catch{tracksPromise=null;fail();return}
+ }catch{fail();return}
  audioPlayer.playbackRate=db.rate
  audioPlayer.play().catch(fail)
 }

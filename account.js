@@ -54,7 +54,7 @@ async function bootStudy(){
  studyKey=guestMode?guestPrefix+'progress':signedIn?scope+cloudURL+':'+account.user.id:localKey
  inkPrefix=studyKey+'.cardInk.'
  const appScript=document.createElement('script')
- appScript.src='app.js?v=google1'
+ appScript.src='app.js?v=books1'
  appScript.onerror=()=>{document.querySelector('main').textContent='程式載入失敗，請重新整理。'}
  document.body.append(appScript)
 }
