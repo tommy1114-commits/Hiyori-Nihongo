@@ -196,7 +196,7 @@ function previewLesson(i){playClip('p0',L[i].points[0].japanesePlain,null,null,t
 const audioPacks=new Map()
 function getAudioPack(url){
  if(!audioPacks.has(url)){
-  const request=fetch(url.startsWith('voice-')?url+'?v=nemo2':url).then(r=>{if(!r.ok)throw Error('audio');return r.json()}).catch(e=>{audioPacks.delete(url);throw e})
+  const request=fetch(url.startsWith('voice-')?url+'?v=b2-1':url).then(r=>{if(!r.ok)throw Error('audio');return r.json()}).catch(e=>{audioPacks.delete(url);throw e})
   audioPacks.set(url,request)
   if(audioPacks.size>4)audioPacks.delete(audioPacks.keys().next().value)
  }
